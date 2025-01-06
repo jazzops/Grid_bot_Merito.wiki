@@ -4,14 +4,14 @@ Protototyp Panel Sieci Energetycznej
 Monitoruj zużycie i generację energii w czasie rzeczywistym
 
 Welcome to Our project
-(https://smart-grid-gems-22.lovable.app/)
+(https://smart-grid-gems-95.lovable.app/)
 
 How can I edit this code?
 There are several ways of editing your application.
 
 Use browser
 
-Simply visit the (https://smart-grid-gems-22.lovable.app/) and start prompting.
+Simply visit the (https://smart-grid-gems-95.lovable.app/) and start prompting.
 
 Changes made via Lovable will be committed automatically to this repo.
 
